@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "profile": "paper",
+  "config": {
+    "trials": 1024,
+    "horizons": [
+      2000,
+      10000
+    ],
+    "grid_size": 101,
+    "basin_horizon": 10000,
+    "batch_size": 4096,
+    "tolerance": 1e-05,
+    "invariant_tolerance": 1e-12,
+    "eta": 0.1,
+    "sweep_seed": 20261206,
+    "pilot_seed": 20261204,
+    "audit_seed": 20261205,
+    "audit_starts": 100,
+    "trajectory_depth": 200,
+    "finite_difference_step": 1e-06
+  },
+  "started_utc": "2026-12-04T14:57:09.413196+00:00",
+  "angles_deg": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    53.0,
+    54.0,
+    54.735610317245346,
+    55.0,
+    56.0,
+    57.0,
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0
+  ],
+  "exact_boundary_deg": 54.735610317245346,
+  "exact_boundary_reduced_matrix": [
+    [
+      3.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "methods": [
+    "ideal_layernorm",
+    "ambient_l2_3d"
+  ],
+  "labels": {
+    "0": "principal",
+    "1": "opposite",
+    "2": "unresolved",
+    "3": "nonprincipal agreement",
+    "4": "exact antipodal fixed",
+    "5": "rank-one fixed (nonantipodal)"
+  },
+  "precision": "float64",
+  "angle_conventions": "CLI/figures degrees; basin alpha,s radians",
+  "row_convention": "batch x tokens x features; synchronous old-state token means; last-axis feature centering",
+  "rng": "numpy.default_rng PCG64; one raw draw array per experiment, reused across methods/angles",
+  "versions": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "git_revision": "e9fde1fad8a65305dfd7d43e2a50104a84802f3f",
+  "git_dirty": false,
+  "source_sha256": {
+    "metrics.py": "0f3db8da06e3ed0535c70a617250088b017e44c43d5cdaffdf35478329355b20",
+    "analysis.py": "a85891961cb2ce864d7b2efa54c6aff0c81c7accc8ca376d84d3c312f70a738c",
+    "__init__.py": "b8725121e3a46a2f192b7aa49f5ea8f20d6fc3c06191c6e4587053650157f850",
+    "plots.py": "5e4ed6ca74c48eb9ee8dca2eb3d5dd66e6339b8f2e1f19e5055b08135a0b88f9",
+    "experiments.py": "b6d53692486757ca3194f4daa2eb649a8c41cb016f39135abfdbb10987abf2d1",
+    "__main__.py": "227b209338eb05bbcb12c03ae775baeb64645f9f9202d619fdc98c7490a279ae",
+    "report.py": "78a63c7651cfc594b7a6df88913ae89a2a524fc7d2a942e0d9d542bc4b40c596",
+    "dynamics.py": "2b4ba4262d2e8acda363bf85b1caba1538938a8394083527d286e4323608e6d6"
+  },
+  "memory_strategy": "batched two-token updates; two sweep checkpoints, basin terminal states; no early stopping",
+  "timings_seconds": {
+    "pilot": 0.49685820800368674,
+    "audit": 0.05462545799673535,
+    "local": 0.049698415998136625,
+    "trajectories": 0.00452512499759905,
+    "sweep": 22.130558125005336,
+    "basins": 7.828389000002062,
+    "total_numerical": 30.576590666998527
+  },
+  "benchmark": {
+    "trials": 128,
+    "layers": 200,
+    "seconds": 0.0017101660050684586
+  },
+  "peak_rss_mib": 41.59375,
+  "finished_utc": "2026-12-04T15:45:53.868937+00:00",
+  "artifacts": {
+    "epsilon_factors.csv": "ebe055ddc4bc3fdaea6f3ccb80ccd86cfb7b4a7595135adb0ba5f00f6150ebac",
+    "antipodal_factors.csv": "4548dd640701aad03ec9821fe53044d5262080276c518aec543907da23accde1",
+    "basin_counts.csv": "b5d1b0d26ba1a027c7ed8edebcf2caa0f741dc33a0669dadd87e56d8e0bd342c",
+    "pilot.npz": "829de8c3399a1cd138a25fbd7c538ec6b5f908360aea2ebe8c89dd0fdf26d054",
+    "sweep_counts.csv": "5e5a166fcacd790c2534e13eff089b91fa76e7196d63913bd96fa7cb4cc22122",
+    "sweep.npz": "aa556f744411777b139362a41e0e88d6d1193c1c850ef64709314c51a381dd80",
+    "label_transitions.csv": "b92aed1b444d1c0b79af368283f81910542d25ce7155c7ecbe361d6d3e5c3bb4",
+    "pilot.csv": "1c6a331037449cafc3d02b7575582fe6912e85b4d95baf46411b7c151c549ab6",
+    "audit_summary.json": "c564b46b80aa4e5ffaa895d51d728777ff2d5096d7a01c829e2d570522899985",
+    "basins.npz": "fb3a8cd8d29cc3b129c68af01d6552abd515a0655ef0d325df6c22a950e65b66",
+    "trajectories.npz": "67dfe3a05d373a9b323e8d2d009a3dfa729dd07deeae81a5a83567ca80c9a334",
+    "l2_2d_control.csv": "e5b8927631b5afaaac6570154fb592606a639ac72d92acf1fb8d4c98d8e80dbc",
+    "audit_checks.csv": "7059e40e8569b3a9e0c0845f0c1ebfb7837cc206f694a26c58b7bec000f6e8f0"
+  }
+}

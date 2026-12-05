@@ -1,0 +1,16 @@
+{
+  "numerical_manifest_sha256": "408dd21812b3d7091287f8a427e9ba5769e334d9cca0938e8f86f6d9695c2ea6",
+  "renderer_sha256": "5e4ed6ca74c48eb9ee8dca2eb3d5dd66e6339b8f2e1f19e5055b08135a0b88f9",
+  "runtime_seconds": 1.2812196669983678,
+  "dpi": 320,
+  "files": {
+    "figure_4.png": "256cee10d5e2e7951da156cccfc501fec8c5cab5f81e02927b948d30c098f747",
+    "figure_4.pdf": "c4b0e93aad8397117083aa365d5abffa250859ff165fa2f0fb6fcd1e4796c4da",
+    "figure_2.png": "77396bdffb2b53380f239acfded7d30cb5d9220397f1635e05dcd2c821c6986d",
+    "figure_1.pdf": "00f0c62a439cb8de196cc42a9ae1dea19fad06b04f1329ac4c339a7600fdf52d",
+    "figure_3.png": "070b860c92111360e2829adce9e2164269e498d70a40d8da2fb879ed49784970",
+    "figure_1.png": "e2ff50f578264aaef2265c603b798180b54ed3c519b7eda582781fa286cc9122",
+    "figure_3.pdf": "137842938b94a04ec03a50d0d607f45190e68e708db362ae8dd533b8c4416cfd",
+    "figure_2.pdf": "b9453d202dfbea8653bae339b58c4d9137eef1c79819f360cb899f2bf804b99b"
+  }
+}

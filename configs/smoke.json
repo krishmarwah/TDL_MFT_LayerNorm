@@ -1,0 +1,16 @@
+{
+  "trials": 32,
+  "horizons": [20, 100],
+  "grid_size": 11,
+  "basin_horizon": 100,
+  "batch_size": 64,
+  "tolerance": 0.00001,
+  "invariant_tolerance": 1e-12,
+  "eta": 0.1,
+  "sweep_seed": 20261206,
+  "pilot_seed": 20261204,
+  "audit_seed": 20261205,
+  "audit_starts": 3,
+  "trajectory_depth": 200,
+  "finite_difference_step": 1e-6
+}

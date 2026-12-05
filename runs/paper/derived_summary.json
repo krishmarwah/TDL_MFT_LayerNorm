@@ -1,0 +1,45 @@
+{
+  "changed_total": 5,
+  "changed_away_from_classified_total": 0,
+  "changed_rows": [
+    {
+      "method": "ideal_layernorm",
+      "angle_deg": "55.0",
+      "from_layer": "2000",
+      "to_layer": "10000",
+      "from_label": "unresolved",
+      "to_label": "opposite",
+      "count": "1"
+    },
+    {
+      "method": "ideal_layernorm",
+      "angle_deg": "56.0",
+      "from_layer": "2000",
+      "to_layer": "10000",
+      "from_label": "unresolved",
+      "to_label": "opposite",
+      "count": "3"
+    },
+    {
+      "method": "ideal_layernorm",
+      "angle_deg": "85.0",
+      "from_layer": "2000",
+      "to_layer": "10000",
+      "from_label": "unresolved",
+      "to_label": "principal",
+      "count": "1"
+    }
+  ],
+  "away_rows": [],
+  "max_epsilon_factor_error": 3.2636726654544645e-11,
+  "max_epsilon_fixed_residual": 1.1102230246251565e-16,
+  "max_antipodal_factor_error": 8.637535131583718e-13,
+  "initial_cosines": [
+    -0.9713379748520298,
+    -0.9713379748520298
+  ],
+  "final_cosines": [
+    1.0000000000000002,
+    -1.0000000000000002
+  ]
+}

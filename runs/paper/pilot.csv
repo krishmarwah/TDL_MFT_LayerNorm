@@ -1,0 +1,9 @@
+method,angle_deg,layer,trials,principal,opposite,unresolved
+ideal_layernorm,0,2000,256,256,0,0
+ideal_layernorm,45,2000,256,256,0,0
+ideal_layernorm,55,2000,256,256,0,0
+ideal_layernorm,60,2000,256,251,5,0
+ideal_layernorm,75,2000,256,239,17,0
+ideal_layernorm,90,2000,256,234,22,0
+ambient_l2_3d,0,2000,256,256,0,0
+ambient_l2_3d,90,2000,256,256,0,0

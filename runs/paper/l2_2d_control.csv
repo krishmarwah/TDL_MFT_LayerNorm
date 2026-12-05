@@ -1,0 +1,2 @@
+name,kappa,initial_alpha_rad,initial_s_rad,layer,predicted_factor,principal_error,opposition_error,label,measured_factor
+ordinary_l2_2d_counterexample,-1,0.1,0.12,10000,0.9,1.9973546157884559,8.355534721610419e-17,opposite,0.8999999999996355
